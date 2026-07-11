@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <title>Case 8 – Mini Physics Sandbox</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        #canvas { border: 1px solid #ccc; }
+    </style>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<h2>Case 8 – Mini Physics Sandbox</h2>
+
+<label>
+    Antal partikler:
+    <input type="range" id="countSlider" min="100" max="50000" value="1000">
+    <span id="countLabel">1000</span>
+</label>
+
+<br><br>
+
+<button id="btnStart">Start simulation</button>
+
+<button id="btnPause">Pause</button>
+<button id="btnReset">Reset</button>
+
+<br><br>
+
+<label>
+    Gravity:
+    <input type="range" id="gravitySlider" min="0" max="1000" value="200">
+    <span id="gravityLabel">200</span>
+</label>
+<label>
+    FPS:
+    <input type="range" id="fpsSlider" min="10" max="240" value="60">
+    <span id="fpsLabel">60</span>
+</label>
+
+
+<p>FPS: <span id="fps">0</span></p>
+
+
+<p>Opdateringstid: <span id="ms">0</span> ms</p>
+
+<canvas id="canvas" width="800" height="500"></canvas>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
